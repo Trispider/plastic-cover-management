@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "enterprise-app-mgmt"
+  },
+  "targets": {
+    "enterprise-app-mgmt": {
+      "hosting": {
+        "plasticmanagement": [
+          "plasticmanagement"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
